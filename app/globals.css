@@ -49,7 +49,8 @@ p {
 }
 
 .main-section {
-  @apply py-4 md:py-6;
+  padding-top: 2rem;
+  padding-bottom: 1rem;
   width: 100%;
 }
 
@@ -136,15 +137,18 @@ p {
     padding: 1.25rem 0 0.5rem;
   }
 
-  .main-section {
-    padding-bottom: 0;
-  }
-
   .main-nav {
     justify-content: center;
     gap: 0.25rem 1.25rem;
     width: 100%;
     margin-top: 10px;
+  }
+}
+
+@media (min-width: 768px) {
+  .main-section {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
   }
 }
 
@@ -164,7 +168,7 @@ p {
 .hero-eyebrow {
   margin-bottom: 1.5rem;
   color: var(--accent);
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   font-weight: 700;
   line-height: 1;
   letter-spacing: 0.18em;
@@ -260,94 +264,6 @@ p {
 
   .hero-actions {
     margin-top: 2rem;
-  }
-}
-
-/* technologies */
-
-.technologies-section {
-  width: 100%;
-  padding: 5rem 0 1.5rem;
-}
-
-.technologies-heading {
-  max-width: 42rem;
-}
-
-.technologies-eyebrow {
-  margin-bottom: 1rem;
-  color: var(--accent);
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-}
-
-.technologies-title {
-  margin: 0;
-  color: var(--foreground);
-  font-size: clamp(2rem, 4vw, 2.75rem);
-  font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -0.035em;
-}
-
-.technologies-description {
-  max-width: 38rem;
-  margin-top: 1rem;
-  color: var(--muted);
-  font-size: 1rem;
-  line-height: 1.7;
-}
-
-.technologies-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  padding: 0;
-  margin: 2.5rem 0 0;
-  list-style: none;
-}
-
-.technology-item {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  min-height: 5.5rem;
-  padding: 1.25rem;
-  border-top: 1px solid var(--border);
-  color: var(--foreground);
-  font-size: 1rem;
-  font-weight: 600;
-}
-
-.technology-icon {
-  flex-shrink: 0;
-  color: var(--accent);
-  font-size: 1.75rem;
-}
-
-@media (min-width: 768px) {
-  .technologies-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 639px) {
-  .technologies-section {
-    padding-top: 3.25rem;
-    padding-bottom: 1rem;
-  }
-
-  .technologies-grid {
-    grid-template-columns: 1fr;
-    gap: 0;
-    margin-top: 2rem;
-  }
-
-  .technology-item {
-    min-height: 4.75rem;
   }
 }
 
@@ -533,13 +449,107 @@ p {
 
 .recent-projects-heading {
   @apply mt-8 sm:mt-4 mb-6;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
   font-size: clamp(2rem, 4vw, 2.75rem);
 }
 
 @media (max-width: 639px) {
+  .recent-projects-section {
+    padding-top: 2.25rem;
+  }
+
   .recent-projects-heading {
-    margin-top: 1rem;
+    /* margin-top: 1rem; */
     margin-bottom: 0.5rem;
+  }
+}
+
+/* technologies */
+
+.technologies-section {
+  width: 100%;
+  padding: 5rem 0 0;
+}
+
+.technologies-heading {
+  max-width: 42rem;
+}
+
+.technologies-eyebrow {
+  margin-top: 0.8rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.technologies-title {
+  margin: 0;
+  color: var(--foreground);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+.technologies-description {
+  max-width: 38rem;
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.technologies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 2.5rem 0 0;
+  list-style: none;
+}
+
+.technology-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 5.5rem;
+  padding: 1.25rem;
+  border-top: 1px solid var(--border);
+  color: var(--foreground);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.technology-icon {
+  flex-shrink: 0;
+  color: var(--accent);
+  font-size: 1.75rem;
+}
+
+@media (min-width: 768px) {
+  .technologies-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 639px) {
+  .technologies-section {
+    padding-top: 3.8rem;
+  }
+
+  .technologies-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 2rem;
+  }
+
+  .technology-item {
+    min-height: 4.75rem;
   }
 }
 
